@@ -39,7 +39,7 @@ export default function Header() {
       ],
     },
     { name: "About Us", href: "/about" },
-    { name: "Contact Us", href: "/contact" },
+    // { name: "Contact Us", href: "/contact" },
     { name: "Privacy Policy", href: "/privacy-policy" },
   ];
 
